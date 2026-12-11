@@ -1,4 +1,4 @@
-#75 Days of Python & PostgreSQL 
+# 75 Days of Python & PostgreSQL 
 
 A 75-day coding practice challenge to strengthen my Python programming and PostgreSQL skills.
 
