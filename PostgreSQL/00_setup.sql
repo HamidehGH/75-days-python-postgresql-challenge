@@ -1,4 +1,4 @@
--- Part 1: Setup (DDL & Data Insertion
+-- Part 1: Setup (DDL & Data Insertion)
 -- 1. Create Tables
 
 CREATE TABLE tenants (
