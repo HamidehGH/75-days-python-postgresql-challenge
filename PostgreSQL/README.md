@@ -1,4 +1,5 @@
-The Scenario: "TechFlow" - A SaaS Project Management Platform
+# The Scenario: "TechFlow" - A SaaS Project Management Platform
+
 A SaaS company that provides project management software to various corporate clients.
 Database needs to track:
 1. Tenants (Clients): Companies that subscribe to the software.
